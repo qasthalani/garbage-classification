@@ -71,4 +71,4 @@ streamlit run app.py
 
 ## Author
 **Nabilah Yasmin Qasthalani**
-[Linkedin]<https://www.linkedin.com/in/qasthalani/>
+[[Linkedin](https://www.linkedin.com/in/qasthalani/)]
